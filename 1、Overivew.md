@@ -9,7 +9,7 @@ Jest源于Facebook两年前的构想，用于快速、可靠地测试Web聊天�
 我们已经在Facebook亲眼看到花更多的时间用于开发你的应用是多么重要（相对于花时间去准备开发你的应用），而这就是Jest关注并正在解决的问题。
 
 ### 从上面的描述中，我们可以看出Jest具有以下测试特性
-1、<strong>适应性：</strong> Jest是模块化、可扩展和可配置的。
+1、<strong>适应性:</strong> Jest是模块化、可扩展和可配置的。
 
 2、<strong>快速和沙盒:</strong> Jest虚拟化JavaScript环境,能模拟浏览器,并在工作进程之间并行运行测试。
 
@@ -17,4 +17,7 @@ Jest源于Facebook两年前的构想，用于快速、可靠地测试Web聊天�
 
 4、<strong>快速交互模式:</strong> 错误信息会有帮助的颜色编码标记,堆栈跟踪快速指向问题的根源。
 
+5、<strong>兼容性强:</strong> 目前Jest已与前端各大主流框架无缝结合（Vue.js,AngularJS,Angular,MobX,Redux)
 
+### 项目目的
+Vue-jest-test这个项目的建立主要是给热爱Vue.js的童鞋们针对现有或新建Vue项目进行单元、以及集成测试讲解，希望能予一定的帮助。
