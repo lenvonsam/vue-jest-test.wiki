@@ -56,4 +56,6 @@ describe('hello world', () => {
 ```
 npm run test
 ```
+![](https://github.com/lenvonsam/vue-jest-test/blob/master/static/unitResult.jpg)
 
+结果如上图所示，表明已成功将Jest集成到现有项目中，真是可喜可贺^_^
