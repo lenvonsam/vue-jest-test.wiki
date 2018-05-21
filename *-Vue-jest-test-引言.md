@@ -19,7 +19,7 @@ Jest源于Facebook两年前的构想，用于快速、可靠地测试Web聊天�
 
 5、<strong>兼容性强:</strong> 目前Jest已与前端各大主流框架无缝结合（Vue.js,AngularJS,Angular,MobX,Redux)。
 
-6、<strong>e2e</strong> 对于nightmare和nightwatch这两个主流的端对端集成测试框架有很好的结合。
+6、<strong>e2e:</strong> 对于nightmare和nightwatch这两个主流的端对端集成测试框架有很好的结合。
 
 ### 项目目的
 Vue-jest-test这个项目的建立主要是给热爱Vue.js的童鞋们针对现有或新建Vue项目进行单元、以及集成测试讲解，希望能予一定的帮助。
